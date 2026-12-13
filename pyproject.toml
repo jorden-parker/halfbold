@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Turn a Regular + Bold font pair into a bionic-reading font that bolds the first half of every word"
 readme = "README.md"
 authors = [
-    { name = "Jorden Parker", email = "46564506+jorden-parker@users.noreply.github.com" }
+    { name = "Jorden Parker" }
 ]
 requires-python = ">=3.14"
 dependencies = [
